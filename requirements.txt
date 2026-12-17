@@ -1,4 +1,9 @@
-streamlit
-camelot-py
-pdfplumber
+streamlit>=1.30
 pandas
+pymupdf>=1.24          # Hybrid OCR + to_markdown
+camelot-py>=0.11       # Ekstraksi tabel PDF digital
+pdfplumber             # Fallback tabel tanpa garis
+pytesseract>=0.3       # OCR gambar
+pillow                 # Load gambar
+opencv-python-headless # Dibutuhkan PyMuPDF untuk deteksi area OCR
+# rapidocr-onnxruntime # Opsional: ganti Tesseract untuk akurasi lebih tinggi
